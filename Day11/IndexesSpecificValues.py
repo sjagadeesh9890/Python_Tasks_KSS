@@ -1,0 +1,12 @@
+# A quality check system stores product defect codes:
+'''[2, 4, 1, 4, 3, 4, 5]
+Task:
+●
+Find the indexes where value = 4 using NumPy searching.'''
+
+import numpy as np
+
+defect_codes = np.array([2, 4, 1, 4, 3, 4, 5])
+
+indices = np.where(defect_codes == 4)[0]
+print(indices)
