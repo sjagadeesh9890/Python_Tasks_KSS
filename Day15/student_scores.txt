@@ -1,0 +1,4 @@
+Class average: 66.25
+Students scoring above 50:
+Asha: 78
+Meera: 92
