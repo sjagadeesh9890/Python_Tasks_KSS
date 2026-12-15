@@ -1,0 +1,34 @@
+FastAPI Student Management System
+CRUD Q1 - Viva Questions
+
+Name:
+
+1. What is CRUD in FastAPI?
+Answer: CRUD means Create,Read,Update and delete.where in API I use POST,GET,PUT and DELETE operations.
+
+2. Why do we use the POST method for inserting data?
+Answer: where can I use to create a new record of students/POST.
+
+3. What is the difference between PUT and PATCH?
+Answer: In API PUT can update overall the record and PATCH can update one field in records.
+
+4. What is a path parameter?
+Answer: 4. It is a value passed in the URL. In /students/1, 1 is the student ID passed to the     function.
+
+5. What is the request body in FastAPI?
+Answer: It is the data sent with the request. For example, my POST request sends the student’s name, age, course, and marks as JSON. rewrite with own words
+
+6. Why do we use Pydantic models?
+Answer: The required fields and validate their types, such as age is an integer or not.
+
+7. What status code does our API return for successful deletion?
+Answer: 200 Ok will display when the successful deletion take place.
+
+8. How can we check whether a student exists before updating?
+Answer: 8. I look up the student by ID. If the record exists, I update it. If the ID is missing, I return 404.
+
+9. What happens if duplicate IDs are inserted?
+Answer: In a Python list, duplicate IDs can make the API act on the first matching record. In my SQLite version, the primary key prevents duplicate IDs.
+
+10. How does FastAPI automatically generate Swagger UI?
+Answer: FastAPI generates an OpenAPI schema from my routes and models. Swagger UI uses that schema to show and test the endpoints at /docs.
